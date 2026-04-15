@@ -1,16 +1,32 @@
-## Hi there 👋
+### Hi, I'm Omar 👋
 
-<!--
-**omarjubouri/omarjubouri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  Cybersecurity student @ **Bilad Alrafidain University** · SOC Intern @ **HexDefender** · Baqubah, Iraq 🇮🇶
 
-Here are some ideas to get you started:
+  ---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  #### 🔎 About this profile
+
+  I'm building a public identity for my security career. My real verified identity lives on Keybase:
+
+  ➡️  **[keybase.io/omarjubouri](https://keybase.io/omarjubouri)**
+
+  ---
+
+  #### 🧠 Currently learning
+
+  - SIEM tuning · Sigma rules
+  - Threat hunting on Windows events
+  - OSINT for pre-engagement recon
+
+  ---
+
+  #### 🏫 University
+
+  [Bilad Alrafidain University (BAU)](https://bau.edu.iq) — Baqubah, Diyala
+
+  <!--
+    Flag part 1/3 (scavenger trail — keep climbing):
+    HexDefender{sc4tt3r3d...
+    Next stop: the Keybase profile linked above.
+  -->
+
